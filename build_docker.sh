@@ -1,0 +1,1 @@
+docker build -t com.tuvalsoft.applet.template:latest .
